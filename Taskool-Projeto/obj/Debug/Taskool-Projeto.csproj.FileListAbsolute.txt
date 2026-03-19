@@ -1,0 +1,11 @@
+C:\Users\Davi Guedes\Documents\Competidor\Taskool-Projeto\Taskool-Projeto\bin\Debug\Taskool-Projeto.exe.config
+C:\Users\Davi Guedes\Documents\Competidor\Taskool-Projeto\Taskool-Projeto\bin\Debug\Taskool-Projeto.exe
+C:\Users\Davi Guedes\Documents\Competidor\Taskool-Projeto\Taskool-Projeto\bin\Debug\Taskool-Projeto.pdb
+C:\Users\Davi Guedes\Documents\Competidor\Taskool-Projeto\Taskool-Projeto\obj\Debug\Taskool-Projeto.csproj.AssemblyReference.cache
+C:\Users\Davi Guedes\Documents\Competidor\Taskool-Projeto\Taskool-Projeto\obj\Debug\Taskool_Projeto.autenticacao.resources
+C:\Users\Davi Guedes\Documents\Competidor\Taskool-Projeto\Taskool-Projeto\obj\Debug\Taskool_Projeto.Form2.resources
+C:\Users\Davi Guedes\Documents\Competidor\Taskool-Projeto\Taskool-Projeto\obj\Debug\Taskool_Projeto.Properties.Resources.resources
+C:\Users\Davi Guedes\Documents\Competidor\Taskool-Projeto\Taskool-Projeto\obj\Debug\Taskool-Projeto.csproj.GenerateResource.cache
+C:\Users\Davi Guedes\Documents\Competidor\Taskool-Projeto\Taskool-Projeto\obj\Debug\Taskool-Projeto.csproj.CoreCompileInputs.cache
+C:\Users\Davi Guedes\Documents\Competidor\Taskool-Projeto\Taskool-Projeto\obj\Debug\Taskool-Projeto.exe
+C:\Users\Davi Guedes\Documents\Competidor\Taskool-Projeto\Taskool-Projeto\obj\Debug\Taskool-Projeto.pdb
